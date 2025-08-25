@@ -1,0 +1,25 @@
+button {
+  background-color: #ffbb02; 
+  color: rgb(0, 0, 0);
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #f16305; 
+}
+
+
+body {
+  background-color: lightblue;  /* change this to any color you like */
+  margin: 50px;   /* removes default white space */
+  padding: 200px;
+  font-family: Arial, sans-serif;  /* optional: sets page font */
+}
+
+
+
